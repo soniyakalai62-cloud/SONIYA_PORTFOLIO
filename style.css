@@ -1,0 +1,107 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #f1f6fa;
+  color: #333;
+  line-height: 1.6;
+}
+header {
+  background: #57afbe;
+  color: #1a1616;
+  padding: 15px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+header nav a {
+  color: #406c72;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav a:hover {
+  color: #6654cf;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+h1, h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* About Section */
+#about p {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.skill {
+  background: #52b3b9;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* Projects */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.project-card:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+/* Contact Form */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input, textarea, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+}
+button:hover {
+  background: #45dd59;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #5ba8a8;
+  color: rgb(192, 28, 28);
+  margin-top: 20px;
+}
